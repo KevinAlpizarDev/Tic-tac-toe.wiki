@@ -9,7 +9,8 @@ Este documento detalla la implementación del componente `MenuItem` utilizando *
 
 ## Estructura del Componente
 
-### 1. Recibir `props` en `MenuItem`
+```ts
+1. Recibir `props` en `MenuItem`
 El componente `MenuItem` necesita recibir un objeto `item` como prop, lo que le permite ser dinámico y recibir diferentes datos según sea necesario.
 
 ### 2. Definir el `type` para `MenuItem`
